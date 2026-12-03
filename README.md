@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Abdelrahman-tech453&theme=0)](https://git-wrapped.com/profiles/Abdelrahman-tech453)
 <!--
 **Abdelrahman-tech453/Abdelrahman-tech453** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
